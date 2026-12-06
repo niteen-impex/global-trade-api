@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Viaan Global Trade. All rights reserved.
 ### Submit an enquiry (public)
 POST http://localhost:8080/api/enquiries
 Content-Type: application/json

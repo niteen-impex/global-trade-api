@@ -1,3 +1,4 @@
+// Copyright (c) 2026 Viaan Global Trade. All rights reserved.
 package com.globaltrade.api.config;
 
 import org.springframework.beans.factory.annotation.Value;

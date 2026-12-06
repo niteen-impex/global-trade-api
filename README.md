@@ -1,6 +1,10 @@
 # Global Trade Exim API (Spring Boot 4.2 · Java 25)
 
+Copyright © 2026 Viaan Global Trade. All rights reserved.
+
 The backend for the Angular website. It stores every enquiry from the website's Enquiry form in a PostgreSQL database, and it lets you view and manage those enquiries from the website's `/admin` page.
+
+The copyright notice applies only to original code and materials authored by Viaan Global Trade, not third-party dependencies. Third-party dependency license notices are generated during the Maven build and included in the application JAR at `META-INF/THIRD-PARTY-NOTICES.txt`; those dependencies remain subject to their own license terms.
 
 | Method | URL | Who | What |
 |---|---|---|---|

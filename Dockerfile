@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Viaan Global Trade. All rights reserved.
 # ---------- Build stage ----------
 FROM maven:3.9-eclipse-temurin-25 AS build
 WORKDIR /app
