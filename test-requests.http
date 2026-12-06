@@ -17,20 +17,28 @@ Content-Type: application/json
   "message": "Please share price for 1121 steam basmati, 25 kg bags."
 }
 
+### Log in as admin (copy the returned token to X-Admin-Session below)
+POST http://localhost:8080/api/admin/session
+X-Admin-Key: local-admin-key
+
 ### List enquiries (admin)
 GET http://localhost:8080/api/enquiries?page=0&size=20
-X-Admin-Key: local-admin-key
+X-Admin-Session: <session-token>
 
 ### Stats (admin)
 GET http://localhost:8080/api/enquiries/stats
-X-Admin-Key: local-admin-key
+X-Admin-Session: <session-token>
 
 ### Update status (admin)
 PATCH http://localhost:8080/api/enquiries/1/status
 Content-Type: application/json
-X-Admin-Key: local-admin-key
+X-Admin-Session: <session-token>
 
 { "status": "CONTACTED", "adminNotes": "Sent price list on WhatsApp" }
+
+### Log out
+DELETE http://localhost:8080/api/admin/session
+X-Admin-Session: <session-token>
 
 ### Health
 GET http://localhost:8080/actuator/health

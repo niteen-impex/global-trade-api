@@ -12,7 +12,6 @@ The backend for the Angular website. It stores every enquiry from the website's 
 | DELETE | `/api/enquiries/{id}` | Admin | Delete an enquiry |
 | GET | `/actuator/health` | Public | Health check, returns `{"status":"UP"}` |
 
-Admin requests need the header `X-Admin-Key: <your ADMIN_API_KEY>`. The `/admin` page on the website sends it for you.
 
 ---
 
@@ -31,7 +30,7 @@ To use the local profile in IntelliJ, open **Run → Edit Configurations** and s
 To test it:
 - Open http://localhost:8080/actuator/health. You should see `{"status":"UP"}`.
 - Open `test-requests.http` in IntelliJ and click the ▶ next to each request.
-- Run the Angular site (`npm start`) and submit the Enquiry form. It sends to `http://localhost:8080` automatically. Then open http://localhost:4200/admin and enter the key `local-admin-key`.
+- Run the Angular site (`npm start`) and submit the Enquiry form. It sends to `http://localhost:8080` automatically. Then open http://localhost:4200/admin and enter the key `local-admin-key` (the frontend must support the session endpoints described above).
 
 The in-memory database is wiped each time the app restarts. The online version uses Neon, which keeps the data.
 
