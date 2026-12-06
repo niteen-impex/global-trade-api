@@ -1,0 +1,36 @@
+### Submit an enquiry (public)
+POST http://localhost:8080/api/enquiries
+Content-Type: application/json
+
+{
+  "name": "Test Buyer",
+  "company": "ACME Foods LLC",
+  "email": "buyer@example.com",
+  "phone": "+971 50 123 4567",
+  "country": "UAE",
+  "enquiryType": "Export (buy from us)",
+  "product": "Basmati Rice",
+  "quantity": "25",
+  "unit": "MT",
+  "destinationPort": "Jebel Ali",
+  "incoterm": "CIF",
+  "message": "Please share price for 1121 steam basmati, 25 kg bags."
+}
+
+### List enquiries (admin)
+GET http://localhost:8080/api/enquiries?page=0&size=20
+X-Admin-Key: local-admin-key
+
+### Stats (admin)
+GET http://localhost:8080/api/enquiries/stats
+X-Admin-Key: local-admin-key
+
+### Update status (admin)
+PATCH http://localhost:8080/api/enquiries/1/status
+Content-Type: application/json
+X-Admin-Key: local-admin-key
+
+{ "status": "CONTACTED", "adminNotes": "Sent price list on WhatsApp" }
+
+### Health
+GET http://localhost:8080/actuator/health

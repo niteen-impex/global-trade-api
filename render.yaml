@@ -1,0 +1,19 @@
+# Render Blueprint: New > Blueprint > pick this repo
+services:
+  - type: web
+    name: global-trade-api
+    runtime: docker
+    plan: free
+    region: singapore
+    healthCheckPath: /actuator/health
+    envVars:
+      - key: DATABASE_URL
+        sync: false   # paste the Neon JDBC URL when Render asks
+      - key: DATABASE_USERNAME
+        sync: false
+      - key: DATABASE_PASSWORD
+        sync: false
+      - key: ADMIN_API_KEY
+        generateValue: true
+      - key: CORS_ALLOWED_ORIGINS
+        value: https://viaan-global-trade.vercel.app,http://localhost:4200
