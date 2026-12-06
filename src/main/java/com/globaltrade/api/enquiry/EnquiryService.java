@@ -26,6 +26,7 @@ public class EnquiryService {
         e.setEmail(clean(r.email()).toLowerCase());
         e.setPhone(clean(r.phone()));
         e.setCountry(clean(r.country()));
+        e.setIpAddress(clean(r.ipAddress()));
         e.setEnquiryType(clean(r.enquiryType()));
         e.setProduct(clean(r.product()));
         e.setQuantity(clean(r.quantity()));

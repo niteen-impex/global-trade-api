@@ -30,6 +30,9 @@ public class Enquiry {
     @Column(nullable = false, length = 80)
     private String country;
 
+    @Column(length = 45)
+    private String ipAddress;
+
     @Column(length = 60)
     private String enquiryType;
 
@@ -86,6 +89,8 @@ public class Enquiry {
     public void setPhone(String phone) { this.phone = phone; }
     public String getCountry() { return country; }
     public void setCountry(String country) { this.country = country; }
+    public String getIpAddress() { return ipAddress; }
+    public void setIpAddress(String ipAddress) { this.ipAddress = ipAddress; }
     public String getEnquiryType() { return enquiryType; }
     public void setEnquiryType(String enquiryType) { this.enquiryType = enquiryType; }
     public String getProduct() { return product; }
